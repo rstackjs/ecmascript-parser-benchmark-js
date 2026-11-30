@@ -54,13 +54,13 @@ A high-performance & spec-compliant JavaScript/TypeScript compiler written in Zi
 
 | Parser | Median | RME | Mean | Min | Max | Ops/sec | Relative |
 |--------|--------|-----|------|-----|-----|---------|----------|
-| **SWC Next** | **37.49 ms** | **±3.03%** | **43.02 ms** | **30.97 ms** | **74.15 ms** | **26.67 ops/s** | **baseline** |
-| Yuku | 42.46 ms | ±2.23% | 46.37 ms | 38.33 ms | 63.03 ms | 23.55 ops/s | 1.13× slower |
-| Oxc (raw transfer) | 43.76 ms | ±2.09% | 44.49 ms | 32.39 ms | 81.18 ms | 22.85 ops/s | 1.17× slower |
-| Acorn | 155.93 ms | ±1.59% | 158.26 ms | 146.17 ms | 212.37 ms | 6.41 ops/s | 4.16× slower |
-| Babel | 165.19 ms | ±2.91% | 170.67 ms | 151.02 ms | 269.13 ms | 6.05 ops/s | 4.41× slower |
-| Oxc | 253.26 ms | ±2.13% | 263.28 ms | 240.21 ms | 342.63 ms | 3.95 ops/s | 6.75× slower |
-| SWC | 480.46 ms | ±1.53% | 490.91 ms | 459.44 ms | 691.92 ms | 2.08 ops/s | 12.81× slower |
+| **SWC Next** | **35.76 ms** | **±3.04%** | **36.80 ms** | **26.61 ms** | **90.09 ms** | **27.96 ops/s** | **baseline** |
+| Oxc (raw transfer) | 39.38 ms | ±2.26% | 39.78 ms | 28.12 ms | 87.10 ms | 25.39 ops/s | 1.10× slower |
+| Yuku | 40.38 ms | ±0.76% | 39.58 ms | 35.98 ms | 58.43 ms | 24.76 ops/s | 1.13× slower |
+| Babel | 149.39 ms | ±2.67% | 158.78 ms | 136.08 ms | 263.36 ms | 6.69 ops/s | 4.18× slower |
+| Acorn | 158.96 ms | ±2.02% | 164.44 ms | 146.97 ms | 275.13 ms | 6.29 ops/s | 4.45× slower |
+| Oxc | 263.45 ms | ±1.76% | 277.43 ms | 249.93 ms | 397.57 ms | 3.80 ops/s | 7.37× slower |
+| SWC | 478.11 ms | ±1.96% | 494.27 ms | 460.77 ms | 659.48 ms | 2.09 ops/s | 13.37× slower |
 
 ### [checker.ts](https://raw.githubusercontent.com/yuku-toolchain/parser-benchmark-files/refs/heads/main/checker.ts)
 
@@ -70,12 +70,12 @@ A high-performance & spec-compliant JavaScript/TypeScript compiler written in Zi
 
 | Parser | Median | RME | Mean | Min | Max | Ops/sec | Relative |
 |--------|--------|-----|------|-----|-----|---------|----------|
-| **Yuku** | **13.52 ms** | **±1.48%** | **14.91 ms** | **11.52 ms** | **37.04 ms** | **73.98 ops/s** | **baseline** |
-| SWC Next | 13.57 ms | ±2.82% | 16.36 ms | 12.23 ms | 45.71 ms | 73.71 ops/s | 1.00× slower |
-| Oxc (raw transfer) | 17.15 ms | ±3.41% | 20.86 ms | 15.12 ms | 96.76 ms | 58.30 ops/s | 1.27× slower |
-| Babel | 55.09 ms | ±1.31% | 56.18 ms | 50.46 ms | 82.75 ms | 18.15 ops/s | 4.08× slower |
-| Oxc | 88.44 ms | ±1.55% | 86.83 ms | 76.24 ms | 142.86 ms | 11.31 ops/s | 6.54× slower |
-| SWC | 138.07 ms | ±0.59% | 139.72 ms | 134.19 ms | 162.59 ms | 7.24 ops/s | 10.21× slower |
+| **SWC Next** | **11.99 ms** | **±0.46%** | **12.39 ms** | **11.33 ms** | **21.98 ms** | **83.40 ops/s** | **baseline** |
+| Yuku | 12.41 ms | ±1.42% | 13.92 ms | 10.56 ms | 31.63 ms | 80.56 ops/s | 1.04× slower |
+| Oxc (raw transfer) | 14.52 ms | ±2.83% | 17.38 ms | 13.83 ms | 57.81 ms | 68.89 ops/s | 1.21× slower |
+| Babel | 48.06 ms | ±0.96% | 49.39 ms | 43.76 ms | 90.62 ms | 20.81 ops/s | 4.01× slower |
+| Oxc | 91.45 ms | ±1.50% | 89.02 ms | 79.13 ms | 110.90 ms | 10.94 ops/s | 7.63× slower |
+| SWC | 138.19 ms | ±0.64% | 139.12 ms | 134.08 ms | 252.26 ms | 7.24 ops/s | 11.52× slower |
 | Acorn | Failed to parse | - | - | - | - | - | - |
 
 ### [lib.dom.d.ts](https://raw.githubusercontent.com/yuku-toolchain/parser-benchmark-files/refs/heads/main/lib.dom.d.ts)
@@ -86,12 +86,12 @@ A high-performance & spec-compliant JavaScript/TypeScript compiler written in Zi
 
 | Parser | Median | RME | Mean | Min | Max | Ops/sec | Relative |
 |--------|--------|-----|------|-----|-----|---------|----------|
-| **Yuku** | **4.96 ms** | **±0.97%** | **5.46 ms** | **4.61 ms** | **14.86 ms** | **201.68 ops/s** | **baseline** |
-| SWC Next | 5.63 ms | ±0.84% | 5.99 ms | 5.06 ms | 20.70 ms | 177.62 ops/s | 1.14× slower |
-| Oxc (raw transfer) | 5.80 ms | ±2.41% | 7.71 ms | 5.31 ms | 37.84 ms | 172.40 ops/s | 1.17× slower |
-| Babel | 22.36 ms | ±0.83% | 22.76 ms | 20.22 ms | 40.43 ms | 44.73 ops/s | 4.51× slower |
-| Oxc | 30.87 ms | ±1.68% | 33.24 ms | 29.60 ms | 57.64 ms | 32.39 ops/s | 6.23× slower |
-| SWC | 57.37 ms | ±0.55% | 57.78 ms | 55.16 ms | 87.30 ms | 17.43 ops/s | 11.57× slower |
+| **Yuku** | **4.37 ms** | **±1.03%** | **4.82 ms** | **4.08 ms** | **69.70 ms** | **229.02 ops/s** | **baseline** |
+| SWC Next | 4.50 ms | ±0.27% | 4.64 ms | 4.38 ms | 11.19 ms | 222.21 ops/s | 1.03× slower |
+| Oxc (raw transfer) | 5.26 ms | ±2.31% | 6.38 ms | 4.82 ms | 30.92 ms | 189.98 ops/s | 1.21× slower |
+| Babel | 18.86 ms | ±0.78% | 19.34 ms | 15.77 ms | 35.69 ms | 53.02 ops/s | 4.32× slower |
+| Oxc | 33.65 ms | ±1.07% | 34.82 ms | 31.06 ms | 77.38 ms | 29.72 ops/s | 7.71× slower |
+| SWC | 55.49 ms | ±0.27% | 56.42 ms | 54.73 ms | 73.19 ms | 18.02 ops/s | 12.71× slower |
 | Acorn | Failed to parse | - | - | - | - | - | - |
 
 ### [react.js](https://raw.githubusercontent.com/yuku-toolchain/parser-benchmark-files/refs/heads/main/react.js)
@@ -102,13 +102,13 @@ A high-performance & spec-compliant JavaScript/TypeScript compiler written in Zi
 
 | Parser | Median | RME | Mean | Min | Max | Ops/sec | Relative |
 |--------|--------|-----|------|-----|-----|---------|----------|
-| **SWC Next** | **0.19 ms** | **±0.65%** | **0.21 ms** | **0.15 ms** | **11.76 ms** | **5398.11 ops/s** | **baseline** |
-| Yuku | 0.19 ms | ±0.14% | 0.20 ms | 0.18 ms | 3.27 ms | 5180.22 ops/s | 1.04× slower |
-| Oxc (raw transfer) | 0.20 ms | ±4.98% | 0.37 ms | 0.17 ms | 26.01 ms | 5109.63 ops/s | 1.06× slower |
-| Babel | 0.71 ms | ±0.22% | 0.74 ms | 0.67 ms | 3.23 ms | 1406.88 ops/s | 3.84× slower |
-| Acorn | 0.95 ms | ±0.19% | 0.97 ms | 0.90 ms | 16.74 ms | 1049.00 ops/s | 5.15× slower |
-| Oxc | 1.44 ms | ±1.75% | 1.60 ms | 1.35 ms | 18.22 ms | 693.84 ops/s | 7.78× slower |
-| SWC | 2.91 ms | ±0.30% | 2.98 ms | 2.70 ms | 6.78 ms | 343.78 ops/s | 15.70× slower |
+| **SWC Next** | **0.14 ms** | **±0.16%** | **0.15 ms** | **0.13 ms** | **6.99 ms** | **7130.12 ops/s** | **baseline** |
+| Oxc (raw transfer) | 0.16 ms | ±5.30% | 0.33 ms | 0.13 ms | 32.52 ms | 6300.88 ops/s | 1.13× slower |
+| Yuku | 0.17 ms | ±0.08% | 0.17 ms | 0.15 ms | 1.03 ms | 6039.27 ops/s | 1.18× slower |
+| Babel | 0.61 ms | ±0.13% | 0.62 ms | 0.58 ms | 2.50 ms | 1629.77 ops/s | 4.37× slower |
+| Acorn | 0.94 ms | ±0.17% | 0.95 ms | 0.89 ms | 2.55 ms | 1068.09 ops/s | 6.68× slower |
+| Oxc | 1.49 ms | ±1.29% | 1.63 ms | 1.43 ms | 14.86 ms | 671.44 ops/s | 10.62× slower |
+| SWC | 2.75 ms | ±0.28% | 2.83 ms | 2.65 ms | 7.25 ms | 363.18 ops/s | 19.63× slower |
 
 ## Run Benchmarks
 
