@@ -3,27 +3,27 @@
     text { font: 13px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; fill: #848d97; dominant-baseline: central; font-variant-numeric: tabular-nums }
     .ratio { font-size: 12px; fill: #fff }
   </style>
-  <text x="120" y="11" text-anchor="end">Yuku</text>
-  <rect x="130" y="0" width="35" height="22" rx="4" fill="#FF6B35"/>
-  <text x="173" y="11">4.45 ms</text>
-  <text x="120" y="41" text-anchor="end">SWC Next</text>
-  <rect x="130" y="30" width="35" height="22" rx="4" fill="#2DBD85"/>
-  <text x="173" y="41">4.51 ms</text>
-  <text class="ratio" x="157" y="41" text-anchor="end">1.01×</text>
+  <text x="120" y="11" text-anchor="end">SWC Next</text>
+  <rect x="130" y="0" width="34" height="22" rx="4" fill="#2DBD85"/>
+  <text x="172" y="11">4.31 ms</text>
+  <text x="120" y="41" text-anchor="end">Yuku</text>
+  <rect x="130" y="30" width="35" height="22" rx="4" fill="#FF6B35"/>
+  <text x="173" y="41">4.42 ms</text>
+  <text class="ratio" x="157" y="41" text-anchor="end">1.03×</text>
   <text x="120" y="71" text-anchor="end">Oxc (raw transfer)</text>
   <rect x="130" y="60" width="42" height="22" rx="4" fill="#B5179E"/>
-  <text x="180" y="71">5.39 ms</text>
-  <text class="ratio" x="164" y="71" text-anchor="end">1.21×</text>
+  <text x="180" y="71">5.30 ms</text>
+  <text class="ratio" x="164" y="71" text-anchor="end">1.23×</text>
   <text x="120" y="101" text-anchor="end">Babel</text>
-  <rect x="130" y="90" width="150" height="22" rx="4" fill="#7209B7"/>
-  <text x="288" y="101">19.32 ms</text>
-  <text class="ratio" x="272" y="101" text-anchor="end">4.34×</text>
+  <rect x="130" y="90" width="107" height="22" rx="4" fill="#7209B7"/>
+  <text x="245" y="101">13.60 ms</text>
+  <text class="ratio" x="229" y="101" text-anchor="end">3.16×</text>
   <text x="120" y="131" text-anchor="end">Oxc</text>
-  <rect x="130" y="120" width="241" height="22" rx="4" fill="#F72585"/>
-  <text x="379" y="131">31.12 ms</text>
-  <text class="ratio" x="363" y="131" text-anchor="end">6.99×</text>
+  <rect x="130" y="120" width="253" height="22" rx="4" fill="#F72585"/>
+  <text x="391" y="131">32.32 ms</text>
+  <text class="ratio" x="375" y="131" text-anchor="end">7.50×</text>
   <text x="120" y="161" text-anchor="end">SWC</text>
   <rect x="130" y="150" width="430" height="22" rx="4" fill="#3A86FF"/>
-  <text x="568" y="161">55.42 ms</text>
-  <text class="ratio" x="552" y="161" text-anchor="end">12.44×</text>
+  <text x="568" y="161">54.89 ms</text>
+  <text class="ratio" x="552" y="161" text-anchor="end">12.73×</text>
 </svg>
