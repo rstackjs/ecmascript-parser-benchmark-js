@@ -4,26 +4,26 @@
     .ratio { font-size: 12px; fill: #fff }
   </style>
   <text x="120" y="11" text-anchor="end">SWC Next</text>
-  <rect x="130" y="0" width="36" height="22" rx="4" fill="#2DBD85"/>
-  <text x="174" y="11">11.28 ms</text>
+  <rect x="130" y="0" width="37" height="22" rx="4" fill="#2DBD85"/>
+  <text x="175" y="11">10.99 ms</text>
   <text x="120" y="41" text-anchor="end">Yuku</text>
-  <rect x="130" y="30" width="37" height="22" rx="4" fill="#FF6B35"/>
-  <text x="175" y="41">11.56 ms</text>
-  <text class="ratio" x="159" y="41" text-anchor="end">1.02×</text>
+  <rect x="130" y="30" width="39" height="22" rx="4" fill="#FF6B35"/>
+  <text x="177" y="41">11.61 ms</text>
+  <text class="ratio" x="161" y="41" text-anchor="end">1.06×</text>
   <text x="120" y="71" text-anchor="end">Oxc (raw transfer)</text>
-  <rect x="130" y="60" width="46" height="22" rx="4" fill="#B5179E"/>
-  <text x="184" y="71">14.50 ms</text>
-  <text class="ratio" x="168" y="71" text-anchor="end">1.28×</text>
+  <rect x="130" y="60" width="47" height="22" rx="4" fill="#B5179E"/>
+  <text x="185" y="71">14.11 ms</text>
+  <text class="ratio" x="169" y="71" text-anchor="end">1.28×</text>
   <text x="120" y="101" text-anchor="end">Babel</text>
-  <rect x="130" y="90" width="148" height="22" rx="4" fill="#7209B7"/>
-  <text x="286" y="101">46.59 ms</text>
-  <text class="ratio" x="270" y="101" text-anchor="end">4.13×</text>
+  <rect x="130" y="90" width="154" height="22" rx="4" fill="#7209B7"/>
+  <text x="292" y="101">45.93 ms</text>
+  <text class="ratio" x="276" y="101" text-anchor="end">4.18×</text>
   <text x="120" y="131" text-anchor="end">Oxc</text>
-  <rect x="130" y="120" width="264" height="22" rx="4" fill="#F72585"/>
-  <text x="402" y="131">83.08 ms</text>
-  <text class="ratio" x="386" y="131" text-anchor="end">7.36×</text>
+  <rect x="130" y="120" width="278" height="22" rx="4" fill="#F72585"/>
+  <text x="416" y="131">83.26 ms</text>
+  <text class="ratio" x="400" y="131" text-anchor="end">7.58×</text>
   <text x="120" y="161" text-anchor="end">SWC</text>
   <rect x="130" y="150" width="430" height="22" rx="4" fill="#3A86FF"/>
-  <text x="568" y="161">135.36 ms</text>
-  <text class="ratio" x="552" y="161" text-anchor="end">12.00×</text>
+  <text x="568" y="161">128.61 ms</text>
+  <text class="ratio" x="552" y="161" text-anchor="end">11.71×</text>
 </svg>

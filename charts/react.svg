@@ -4,30 +4,30 @@
     .ratio { font-size: 12px; fill: #fff }
   </style>
   <text x="120" y="11" text-anchor="end">SWC Next</text>
-  <rect x="130" y="0" width="19" height="22" rx="4" fill="#2DBD85"/>
-  <text x="157" y="11">0.13 ms</text>
+  <rect x="130" y="0" width="20" height="22" rx="4" fill="#2DBD85"/>
+  <text x="158" y="11">0.12 ms</text>
   <text x="120" y="41" text-anchor="end">Oxc (raw transfer)</text>
-  <rect x="130" y="30" width="23" height="22" rx="4" fill="#B5179E"/>
-  <text x="161" y="41">0.15 ms</text>
-  <text class="ratio" x="145" y="41" text-anchor="end">1.19×</text>
+  <rect x="130" y="30" width="26" height="22" rx="4" fill="#B5179E"/>
+  <text x="164" y="41">0.16 ms</text>
+  <text class="ratio" x="148" y="41" text-anchor="end">1.27×</text>
   <text x="120" y="71" text-anchor="end">Yuku</text>
   <rect x="130" y="60" width="26" height="22" rx="4" fill="#FF6B35"/>
-  <text x="164" y="71">0.17 ms</text>
-  <text class="ratio" x="148" y="71" text-anchor="end">1.33×</text>
+  <text x="164" y="71">0.16 ms</text>
+  <text class="ratio" x="148" y="71" text-anchor="end">1.30×</text>
   <text x="120" y="101" text-anchor="end">Babel</text>
-  <rect x="130" y="90" width="92" height="22" rx="4" fill="#7209B7"/>
-  <text x="230" y="101">0.62 ms</text>
-  <text class="ratio" x="214" y="101" text-anchor="end">4.81×</text>
+  <rect x="130" y="90" width="96" height="22" rx="4" fill="#7209B7"/>
+  <text x="234" y="101">0.58 ms</text>
+  <text class="ratio" x="218" y="101" text-anchor="end">4.75×</text>
   <text x="120" y="131" text-anchor="end">Acorn</text>
-  <rect x="130" y="120" width="143" height="22" rx="4" fill="#4CC9F0"/>
-  <text x="281" y="131">0.97 ms</text>
-  <text class="ratio" x="265" y="131" text-anchor="end">7.44×</text>
+  <rect x="130" y="120" width="151" height="22" rx="4" fill="#4CC9F0"/>
+  <text x="289" y="131">0.92 ms</text>
+  <text class="ratio" x="273" y="131" text-anchor="end">7.45×</text>
   <text x="120" y="161" text-anchor="end">Oxc</text>
-  <rect x="130" y="150" width="211" height="22" rx="4" fill="#F72585"/>
-  <text x="349" y="161">1.42 ms</text>
-  <text class="ratio" x="333" y="161" text-anchor="end">10.96×</text>
+  <rect x="130" y="150" width="217" height="22" rx="4" fill="#F72585"/>
+  <text x="355" y="161">1.32 ms</text>
+  <text class="ratio" x="339" y="161" text-anchor="end">10.69×</text>
   <text x="120" y="191" text-anchor="end">SWC</text>
   <rect x="130" y="180" width="430" height="22" rx="4" fill="#3A86FF"/>
-  <text x="568" y="191">2.90 ms</text>
-  <text class="ratio" x="552" y="191" text-anchor="end">22.35×</text>
+  <text x="568" y="191">2.61 ms</text>
+  <text class="ratio" x="552" y="191" text-anchor="end">21.21×</text>
 </svg>
